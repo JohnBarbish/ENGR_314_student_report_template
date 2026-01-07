@@ -1,0 +1,141 @@
+\documentclass[11pt]{article}
+\usepackage{student-report}
+
+% manually update the title, author, and author initials.
+\title{Assertion-Evidence Style Report Title}
+\author{Alice Nguyen\\
+        Marco Rossi\\
+        Priya Desai\\
+        Daniel Carter}
+\renewcommand{\authorinitials}{A.N., M.R., P.D., D.C.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%
+% title page
+\studentTitlePage
+\pagebreak
+
+%%%%%%%%%%%%%%%%%%%
+\section{Abstract}
+Brief summary of objectives, methods, key results, and conclusions (150--250 words).
+
+%%%%%%%%%%%%%%%%%%%
+\section{Introduction}
+Describe the experiment's purpose, relevant theory, and objectives. Include background equations, e.g.,
+
+%%%%%%%%%%%%%%%%%%%
+\section{Experimental Setup}
+Describe apparatus and procedures. Include a table of parameters, such as Table~\ref{tab:params}.
+
+%%%%%%%%%%%%%%%%%%%
+\section{Results}
+Present data and analysis. Use side-by-side figures for comparisons, such as Fig.~\ref{fig:subfigure-example}.
+
+
+%%%%%%%%%%%%%%%%%%%
+\section{Discussion}
+Interpret results. Compare to expected results, discuss errors, and sources of uncertainty.
+
+\section{Conclusion}
+Summarize key findings and recommendations.
+
+
+
+%%%%%%%%%%%%%%%%%%%
+\pagebreak
+% This is the standard bibtex file. Do not include the .bib extension in <bib_file_name>.
+% Uncomment the following lines to include your bibliography: 
+\bibliography{{references}}
+\bibliographystyle{plainnat}
+\pagebreak
+
+%%% DELETE THE DEMO SECTION AT THE END
+\appendix
+\section{DEMO SECTION \textcolor{red}{DELETE ME}}
+This is a demonstration section. 
+\textcolor{red}{\textbf{YOU SHOULD NOT INCLUDE THIS SECTION IN REPORT SUBMISSIONS.}}
+
+
+Here is an example citation~\cite{barbish_dynamics_2022}.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{figs/vacuum-mesh-study-0p0625um.png}
+    \caption{Here is an example figure. This caption is a great space to explain the figure to make it 'stand-alone'.}
+    \label{fig:beam-mesh}
+\end{figure}
+
+
+\begin{figure}[h!]
+    \centering
+    \begin{subfigure}{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figs/vacuum-mesh-study-0p0625um.png}
+        \caption{Sentence describing this subfigure.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figs/vacuum-mesh-study-0p0625um.png}
+        \caption{Sentence describing this subfigure.}
+    \end{subfigure}
+    \caption{Here is an example figure with two subfigures. Use this space to compare the subfigures to make it 'stand-alone'.}
+    \label{fig:subfigure-example}
+\end{figure}
+
+
+Here are some example equations.
+
+% 1. Quadratic formula
+\begin{equation}\label{eq:quadratic}
+    x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}    
+\end{equation}
+
+% 2. Taylor series of e^x
+\begin{equation}
+    e^x = \sum_{n=0}^{\infty} \frac{x^n}{n!}    
+\end{equation}
+
+% 3. Chain rule
+\begin{equation}\label{eq:chain}
+    \frac{d}{dx} f(g(x)) = f'(g(x))\,g'(x)    
+\end{equation}
+
+
+% 4. Eigenvalue equation
+\begin{equation}
+    A \mathbf{v} = \lambda \mathbf{v}    
+\end{equation}
+
+% 5. 1D heat equation
+\begin{equation}
+    \frac{\partial u}{\partial t} = \alpha \frac{\partial^2 u}{\partial x^2}    
+\end{equation}
+
+
+% 6. Divergence theorem
+\begin{equation}
+    \iiint_{V} (\nabla \cdot \mathbf{F})\, dV = \iint_{\partial V} \mathbf{F} \cdot d\mathbf{S}    
+\end{equation}
+
+
+Here is an example to a reference to the quadratic equation, which is Eq.~\eqref{eq:quadratic}. Chain rule is Eq.~\eqref{eq:chain}.
+
+
+Here is an example table in Table~\ref{tab:params}.
+\begin{table}[h]
+\centering
+\caption{Experimental parameters}
+\label{tab:params}
+\begin{tabular}{l c r}
+\toprule
+Parameter& Value& Units\\
+\midrule
+$T$    & 298.5 & K\\
+$E$    & 234& GPa\\
+$\nu$& 0.28& -\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document} 

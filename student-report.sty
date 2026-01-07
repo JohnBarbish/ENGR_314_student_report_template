@@ -1,0 +1,98 @@
+% This file includes helpful packages and styling for the report. 
+% You should NOT need to edit this file. 
+% All changes go in the main.tex file.
+
+% laod in helpful packages
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{fancyhdr, lastpage, bbding, pmboxdraw}
+\setlength{\headheight}{14pt}
+% set up highlighting for links and references
+\usepackage[dvipsnames]{xcolor}
+\definecolor{darkblue}{rgb}{0,0,.6}
+\definecolor{darkred}{rgb}{.7,0,0}
+\definecolor{darkgreen}{rgb}{0,.6,0}
+\definecolor{red}{rgb}{.98,0,0}
+\usepackage[colorlinks,pagebackref,pdfusetitle,urlcolor=darkblue,citecolor=darkblue,linkcolor=darkred,bookmarksnumbered,plainpages=false]{hyperref}
+
+% \usepackage{physics} % adds nice commands for math related physics
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{enumitem} % allows customization of enumerate and itemize lists
+\usepackage[bottom]{footmisc} %enables footnotes with bottom option
+\usepackage{epstopdf} % enables pdfLaTeX to convert eps images to pdf images
+
+\usepackage{caption}
+\usepackage{subcaption}
+
+\usepackage{fancyvrb}
+\usepackage{acronym}
+% math packages
+\usepackage{amsmath,amsthm,amsfonts,amssymb,amscd}
+\usepackage{mathrsfs}
+
+\usepackage{bm}
+\usepackage[normalem]{ulem}
+\usepackage[super]{nth}
+
+\usepackage{enumerate}
+\usepackage[numbers,sort]{natbib}
+\usepackage{paralist}
+\usepackage[titletoc,page]{appendix}
+\usepackage[nottoc]{tocbibind}
+
+\usepackage{tcolorbox}
+
+
+\pagestyle{empty}
+
+%%%%%%%%%%%%%%%%%%%%%
+% Title Page Styling
+\newcommand{\ClassNumber}{ENGR 314}
+\newcommand{\ClassName}{Materials and Intermediate Mechanics}
+\newcommand{\authorinitials}{}
+
+\newcommand{\institute}{
+\ClassNumber - \ClassName \par
+Department of Engineering\par
+James Madison University} 
+\makeatletter
+\newcommand{\studentTitlePage}{%
+  \begin{titlepage}
+    \centering
+    {\Huge\bfseries\sffamily\@title}\bigskip\par
+    {\Large\bfseries\@author}\bigskip\par
+    \@date
+    \vfill
+    The authors of this report affirm that we conducted this work and prepared this technical report to the absolute best of our abilities. The authors understand that we are preparing to become practicing engineers, meaning that we take matters of plagiarism and falsification of data very seriously, and we affirm that this submitted report does not contain any plagiarized content or falsified information.
+    
+    \vspace{1em}
+    The authors certify with our initials that this work complies with the James Madison University Honor Code.
+    
+    \vspace{2em}
+    \authorinitials
+    \vfill
+    \noindent\hrule
+    \vspace{1em}
+    \noindent\hrule
+    \vspace{2em}
+    
+    \large\institute
+    
+  \end{titlepage}%
+}
+\makeatother
+
+% \makeatother
+%%%%%%%%%%%%%%%%%%%%%%%%
+% Add figs folder to graphics path for easier organization of files.
+\graphicspath{ {figs/} }
+%%%%%%%%%%%%%%%%%%%%%%%%
+% Set up custom header and footer
+\pagestyle{fancyplain}
+\fancyhf{}
+\lhead{ \fancyplain{}{\ClassName} }
+% \chead{ \fancyplain{}{\ReportName} }
+\rhead{ \fancyplain{}{\authorinitials} }
+\rfoot{\fancyplain{}{page \thepage\ of \pageref{LastPage}}}
