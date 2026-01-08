@@ -31,7 +31,7 @@ Describe apparatus and procedures. Include a table of parameters, such as Table~
 
 %%%%%%%%%%%%%%%%%%%
 \section{Results}
-Present data and analysis. Use side-by-side figures for comparisons, such as Fig.~\ref{fig:subfigure-example}.
+Present data and analysis. Use side-by-side figures for comparisons, such as Fig.~\ref{fig:subfigure-example}. Summarize important quantitative results into concise tables.
 
 
 %%%%%%%%%%%%%%%%%%%
@@ -137,5 +137,97 @@ $\nu$& 0.28& -\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\section{Report Expectations \textcolor{red}{DELETE ME}}
+The expectations for the formatting of the report are outlined below. Additionally, I've provided advice on successfully incorporating the following elements into your report.
+
+\subsection{Equations}
+
+\begin{itemize}
+  \item Should be typed out. Screenshots of equations are not professional.
+  \item Equations are not figures. They should not be captioned or labeled. Rather, they should be discussed as if they were in-line with the text.
+  \item For our class reports, equations should be included on a separate line. For example, use the formatting of the stress equation
+  \begin{equation}\label{eq:stress}
+      \sigma = \frac{F}{A}
+  \end{equation}
+  rather than the in-line version $\sigma=\frac{F}{A}$. This enables you to label the equation, and enables better tracking of important equations.
+\end{itemize}
+
+
+\subsection{Tables}
+Tables should be properly formatted. Some details:
+\begin{itemize}
+    % \tightlist
+    \item Use lines to separate rows and columns as appropriate. Free-floating numbers are inappropriate.
+    \item Tables must not extend into the margins. Reorganize your table so it fits within the print area of the text.
+\end{itemize}
+
+\subsection{Figures}
+\begin{itemize}
+    % \tightlist
+    \item  graphs should be condensed as appropriate. For example, if three specimens of the same material are tested and the stress-strain curves are measured, then a single graph showing all three curves together would be appropriate. This provides for direct comparison of the results, and clearly shows the similarities and differences between the tests.
+    \item Properly scale your axes. For example, if you are doing a 3pt bending test, it would not make sense to show a negative stress, as the specimen isn't being pulled up, it can only be pushed down. By scaling the graphs properly, you maximize the space for the data to be shown.
+    \item Things to include:
+    \begin{itemize}
+        % \tightlist
+        \item Labeled axes with appropriate units. Some examples:
+        \begin{itemize}
+            % \tightlist
+            \item stress (ksi)
+            \item strain (in/in)
+            \item Note: choose the units appropriately so the axes are well scaled. For example, if your stress plots have a stress of $\sim$10,000 psi, using ksi instead of psi will improve the visual clarity of your graphs.
+        \end{itemize}
+        \item Figure caption. Your caption should be at least a sentence, if not 2-3 sentences.
+        \item Experimental data should be shown as individual points on graphs. You should NOT connect the dots, as these lines are not physical and don\textquotesingle t correspond with any physical measurements.
+    \end{itemize}
+    \item Things to \textbf{NOT} include:
+    \begin{itemize}
+        % \tightlist
+        \item A title on your figures. This is redundant, as the caption should fully explain the figure.
+        \item Don't take a screenshot of your figures. Export the picture so it has a good quality, and also does not have a border around the figure. The white background of the figure will blend well with the white background of the report.
+    \end{itemize}
+\end{itemize}
+
+\subsection{Numerical Results}
+\begin{itemize}
+  % \tightlist
+    \item Use an appropriate number of significant figures (sig-figs) when~\emph{reporting} numerical results. As a good rule of thumb, 3 sig-figs is appropriate. Additionally, you should choose your units sensibly. An example:
+    \begin{itemize}
+        % \tightlist
+        \item 234593.58934 psi -\textgreater{} Bad. Too many digits, you are not measuring with this level of accuracy. Additionally, how big is the stress? It is hard to read this number.
+        \item 200 ksi -\textgreater{} Bad. While easier to see the magnitude, this has gotten rid of too many significant digits. Your measurements should be more accurate than a single digit.
+        \item 234 ksi -\textgreater{} Better. This uses an appropriate number of digits that is more in line with the accuracy of the measurement. Choosing ksi here is also helpful, as we can more clearly see the magnitude of the stress is 100\textquotesingle s of ksi.
+    \end{itemize}
+\end{itemize}
+
+\subsection{References}
+\begin{itemize}
+    % \tightlist
+    \item Follow proper IEEE citation methods. For example, if you are referencing an ASTM standard, you should reference the standard, not the website you found the standard on.
+    
+    \item You should only use static references in your lab reports. For example:
+    \begin{itemize}
+        % \tightlist
+        \item A static reference is one that once published, does not change its text, format, or form.
+        \item The ASTM standards, ASM Handbooks, textbooks, and peer-reviewed journal articles are static references.
+        \item Wikipedia and other websites are not static references. They are dynamic, as the website can change, potentially without a visitor being able to easily tell.
+    \end{itemize}
+    
+    \item When discussing information from a reference:
+    \begin{itemize}
+    % \tightlist
+        \item You should include any key important facts or numbers. For example, if discussing an ASTM specification, include its' name (such as: E8 or D638). 
+        \item Also include the relevant number/details from the specification so the reader doesn't need to look it up (such as: the dogbone shape from ASTM E8 has a minimal cross sectional area of 62.5~mm$^2$).
+    \end{itemize}
+\end{itemize}
+
+\subsection{Rubric}
+\begin{itemize}
+% \tightlist
+    \item A rubric for how the lab report has been provided. I suggest reading the rubric and ensuring that the report addresses all parts of the rubric to get a good grade.
+\end{itemize}
+  
+
+
 
 \end{document} 
